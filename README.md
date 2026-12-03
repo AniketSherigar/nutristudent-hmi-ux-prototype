@@ -1,8 +1,8 @@
 # NutriStudent Coach — HMI & UX Interactive Web Application
 
-![React](https://img.shields.io/badge/Frontend-React%2019%20%2B%20TypeScript-61DAFB) ![Vite](https://img.shields.io/badge/Build-Vite%206-646CFF) ![HMI](https://img.shields.io/badge/HMI%20Design-ISO%209241%20%7C%20UML%202.5-orange) ![Zero-API](https://img.shields.io/badge/Engine-100%25%20Local%20Deterministic-10B981)
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-GitHub%20Pages-10B981?logo=githubpages&logoColor=white)](https://anniii001.github.io/nutristudent-hmi-ux-prototype/) ![React](https://img.shields.io/badge/Frontend-React%2019%20%2B%20TypeScript-61DAFB) ![Vite](https://img.shields.io/badge/Build-Vite%206-646CFF) ![HMI](https://img.shields.io/badge/HMI%20Design-ISO%209241%20%7C%20UML%202.5-orange) ![Zero-API](https://img.shields.io/badge/Engine-100%25%20Local%20Deterministic-10B981)
 
-> **Live Demo:** `[NutriStudent Coach on Vercel](<your-vercel-url>)`
+> **Live Demo:** [NutriStudent Coach on GitHub Pages](https://anniii001.github.io/nutristudent-hmi-ux-prototype/)
 >
 > Human-centered nutrition planning and grocery-budgeting web application designed and implemented for the **Human Machine Interfaces (HMI)** course at **Hochschule Darmstadt**. **NutriStudent Coach** combines formal UML interaction modeling (15 use cases, activity & state diagrams), ISO 9241 / Nielsen usability heuristics, and a fast, zero-limit local nutrition & EU supermarket pricing engine—delivering verified macros and realistic student budgets with zero API downtime.
 
@@ -62,3 +62,8 @@ npm run dev
 
 Open `http://localhost:3000` in your browser.
 
+---
+
+## Deployment
+
+Automatically built and deployed to **GitHub Pages** on every push to `main` via `.github/workflows/deploy.yml` (Vite production build).
