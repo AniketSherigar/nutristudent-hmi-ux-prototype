@@ -699,15 +699,22 @@ export const getLivePriceEstimate = async (
     aiTrend = trends[hash % 3];
   }
 
-  const encoded = encodeURIComponent(itemName.trim());
+  const encodedItem = encodeURIComponent(itemName.trim());
   const cityLabel = location || "Germany";
+  const encodedShoppingQuery = encodeURIComponent(`${itemName.trim()} grocery price ${cityLabel}`);
 
   return {
     marketAverage,
     aiTrend,
     sources: [
-      { title: `REWE (${cityLabel})`, uri: `https://shop.rewe.de/productList?search=${encoded}` },
-      { title: `Lidl / Aldi Index`, uri: `https://www.supermarktcheck.de/suche/?q=${encoded}` },
+      {
+        title: `Local Prices (${cityLabel})`,
+        uri: `https://www.google.com/search?tbm=shop&q=${encodedShoppingQuery}`,
+      },
+      {
+        title: `Open Food Facts`,
+        uri: `https://world.openfoodfacts.org/cgi/search.pl?search_terms=${encodedItem}&search_simple=1&action=process`,
+      },
     ],
     lastUpdated: new Date().toLocaleDateString(),
   };
