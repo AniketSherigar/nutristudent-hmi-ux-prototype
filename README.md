@@ -54,7 +54,7 @@ stateDiagram-v2
 ## Run Locally (Zero API Keys Required)
 
 ```bash
-git clone [https://github.com/Anniii001/nutristudent-hmi-ux-prototype.git](https://github.com/Anniii001/nutristudent-hmi-ux-prototype.git)
+git clone [https://github.com/AniketSherigar/nutristudent-hmi-ux-prototype.git](https://github.com/AniketSherigar/nutristudent-hmi-ux-prototype.git)
 cd nutristudent-hmi-ux-prototype
 npm install
 npm run dev
